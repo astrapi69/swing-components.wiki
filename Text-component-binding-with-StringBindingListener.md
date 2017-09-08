@@ -11,7 +11,8 @@ import static de.alpharogroup.model.typesafe.TypeSafeModel.model;
 final NewPasswordPanel newPasswordPanel = new NewPasswordPanel();
 // example of binding model with a textfield with the class StringBindingListener...
 Model<String> usernameModel =  model(from(newPasswordPanel.getModel()).getUsername());
-newPasswordPanel.getTxtUsername().getDocument().addDocumentListener(new StringBindingListener(usernameModel));
+newPasswordPanel.getTxtUsername().getDocument()
+     .addDocumentListener(new StringBindingListener(usernameModel));
 ```
 
 Now the JTextField content is bind with the usernameModel that represent a PropertyModel.
