@@ -37,3 +37,4 @@ public class Scratch {
     }
 }
 ```
+As the class name betrays you can use this code as a scratch.
