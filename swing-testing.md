@@ -3,7 +3,7 @@ Here are some libraries for unit testing swing components:
 * [assertj-swing](https://github.com/assertj/assertj-swing/releases) is a fork of the above
 gradle dependency:
 ```
-implementation("org.assertj:assertj-swing:3.17.1")
+testImplementation("org.assertj:assertj-swing:3.17.1")
 ```
 
 
